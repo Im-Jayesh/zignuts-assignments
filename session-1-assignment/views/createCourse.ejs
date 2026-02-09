@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Course</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="bg-neutral-700 text-gray-200 px-10 py-6 flex justify-between items-center">
+        <h1 class="font-mono font-bold text-4xl">
+            Create Course
+        </h1>
+
+        <a 
+          href="/courses"
+          class="text-sm bg-gray-600 px-4 py-2 rounded hover:bg-gray-500 transition"
+        >
+          Back
+        </a>
+    </div>
+    <div class="container mx-auto p-4">
+        
+        <form action="/courses" method="POST" class="bg-white shadow-md rounded px-8 pt-6 pb-8 mb-4">
+            <div class="mb-4">
+                <label for="name" class="block text-gray-700 text-sm font-bold mb-2">Course Name:</label>
+                <input type="text" id="name" name="name" required class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+            </div>
+            <div class="mb-4">
+                <label for="duration" class="block text-gray-700 text-sm font-bold mb-2">Duration:</label>
+                <input type="text" id="duration" name="duration" required class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+            </div>
+            <div class="mb-4">
+                <label for="fees" class="block text-gray-700 text-sm font-bold mb-2">Fees:</label>
+                <input type="number" id="fees" name="fees" required class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+            </div>
+            <div class="flex items-center justify-between">
+                <button type="submit" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline">Create Course</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
